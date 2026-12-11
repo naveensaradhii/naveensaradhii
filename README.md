@@ -39,4 +39,4 @@ AI Tools · SaaS · Open Source · Vibe Coding · Indie Hacking
 
 ---
 
-\<sub>Building in public. Learning by shipping. Sharing what actually works.\</sub>
+## Building in public. Learning by shipping. Sharing what actually works.

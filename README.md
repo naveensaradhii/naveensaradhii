@@ -32,11 +32,6 @@ AI Tools · SaaS · Open Source · Vibe Coding · Indie Hacking
 - Things I discover while building
 - Open-source projects and experiments
 
-## Find Me Around the Web
-
-- 𝕏 [@naveen_saradhi\_](https://x.com/naveen_saradhi_)
-- GitHub: You're already here :)
-
 ---
 
 ## Building in public. Learning by shipping. Sharing what actually works.

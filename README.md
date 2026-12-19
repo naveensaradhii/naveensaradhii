@@ -22,7 +22,7 @@ AI Tools · SaaS · Open Source · Vibe Coding · Indie Hacking
 
 ## Tech Stack
 
-`TypeScript` · `JavaScript` · `Python` · `React` · `Next.js` · `Node.js` · `Tailwind CSS` · `Docker`
+`TypeScript` · `JavaScript` · `Python` · `React` · `Next.js` · `Node.js` · `Tailwind CSS` · `Docker` 
 
 ## What I Share
 
@@ -32,6 +32,6 @@ AI Tools · SaaS · Open Source · Vibe Coding · Indie Hacking
 - Things I discover while building
 - Open-source projects and experiments
 
----
+--
 
 ## Building in public. Learning by shipping. Sharing what actually works.
